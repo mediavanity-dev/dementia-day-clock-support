@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mediavanity-dev.github.io/dementia-day-clock-support/sitemap.xml
